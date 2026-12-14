@@ -1,107 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scribblitz – Draw fast, make the AI guess</title>
-<meta name="description" content="Scribblitz is a drawing race for friends nearby: everyone draws the same word, and Apple Intelligence on each device guesses live. First to make the AI say the word wins.">
+<title>Scribblitz – Draw together, nearby or online</title>
+<meta name="description" content="Race your friends to make Apple Intelligence guess your sketch. Learn how to host, join online or nearby, and play across iPhone, iPad and Mac.">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Loved+by+the+King&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --navy: #1b3c61;
-    --blue: #3570c9;
-    --sky: #9dd7ec;
-    --sky-light: #ddf2fa;
-    --paper: #f6fafc;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--navy);
-    background: linear-gradient(180deg, var(--sky-light) 0%, var(--sky) 100%) fixed;
-  }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
-  header { text-align: center; margin-bottom: 28px; }
-  header img { width: 128px; height: 128px; border-radius: 29px; box-shadow: 0 8px 20px rgba(27, 60, 97, 0.25); }
-  h1 { font-family: "Loved by the King", cursive; font-weight: 400; font-size: 72px; line-height: 1; margin: 18px 0 6px; }
-  .tagline { margin: 0 auto; max-width: 520px; font-size: 20px; font-weight: 600; }
-  .shots { display: flex; gap: 18px; justify-content: center; margin: 30px 0; flex-wrap: wrap; }
-  .shots img { width: 260px; max-width: 44vw; border-radius: 18px; box-shadow: 0 8px 20px rgba(27, 60, 97, 0.25); }
-  .card {
-    background: var(--paper);
-    border: 2px solid var(--navy);
-    border-radius: 18px;
-    padding: 4px 26px 18px;
-    box-shadow: 0 4px 0 var(--navy);
-    margin-bottom: 24px;
-  }
-  h2 { font-size: 22px; margin: 22px 0 8px; }
-  h3 { font-size: 17px; margin: 18px 0 4px; }
-  p, ul, ol { margin: 0 0 12px; }
-  ul, ol { padding-left: 22px; }
-  li { margin-bottom: 4px; }
-  a { color: var(--blue); }
-  .contact { text-align: center; font-size: 18px; }
-  footer { text-align: center; font-size: 14px; margin-top: 8px; opacity: 0.8; }
-</style>
+<link rel="stylesheet" href="scribblitz.css">
 </head>
 <body>
 <main>
-  <header>
-    <img src="icon.png" alt="Scribblitz app icon">
-    <h1>Scribblitz</h1>
-    <p class="tagline">A drawing race for friends nearby. Everyone draws the same word, and the first to make the AI guess it wins.</p>
+  <header class="hero">
+    <div>
+      <p class="edition">iPhone · iPad · Mac</p>
+      <h1>Scribblitz</h1>
+      <p><strong>One word. Fastest sketch wins.</strong> Everyone draws at once while Apple Intelligence guesses on each player’s device. Can you add the handle before your umbrella gets mistaken for a mushroom?</p>
+      <p><strong>New in 1.3:</strong> invite a friend online to join the people around your table. No accounts needed.</p>
+      <nav class="actions" aria-label="On this page">
+        <a class="button" href="#play">How to play</a>
+        <a href="#help">Help &amp; contact</a>
+      </nav>
+    </div>
+    <img src="scribblitzer.jpg" width="1280" height="720" alt="Scribblitzer, a waving pencil, between a mushroom and an umbrella">
   </header>
 
-  <div class="shots">
-    <img src="screen-drawing.jpg" alt="Drawing an umbrella while the AI asks: is it a mushroom?">
-    <img src="screen-results.jpg" alt="Results screen showing the winning drawing and scores">
-  </div>
+  <section class="play" id="play">
+    <div>
+      <h2>How to play</h2>
+      <ol>
+        <li>Everyone opens Scribblitz on their own device and chooses a name. One player selects <strong>Host a game</strong>.</li>
+        <li><strong>Nearby?</strong> Choose <strong>Join a game</strong> and select the host under <strong>Nearby games</strong>.</li>
+        <li><strong>Further away?</strong> The host selects <strong>Get an invite code</strong>, then <strong>Send invite</strong>. Open the link, or choose <strong>Join a game</strong>, enter the six-character code and select <strong>Join</strong>.</li>
+        <li>The host picks a difficulty and a round length (30, 60 or 90 seconds), then selects <strong>Start round</strong>.</li>
+        <li>Draw the word when the countdown ends. The first player whose device guesses correctly wins. Compare everyone’s sketches and scores after the round.</li>
+      </ol>
+      <p>Easy words earn one point, Medium two and Hard three. Want a warm-up? Choose <strong>Practice solo</strong>.</p>
+    </div>
+    <div class="shots">
+      <img src="screen-drawing.jpg" width="528" height="1147" alt="An unfinished umbrella gets the guess “Is it a mushroom?”">
+      <img src="screen-results.jpg" width="528" height="1147" alt="The winning umbrella alongside the other players’ attempts and scores">
+    </div>
+  </section>
 
-  <div class="card">
-    <h2>How to play</h2>
-    <ol>
-      <li>Everyone opens Scribblitz on their own iPhone or iPad. One player taps <strong>Host a game</strong>; the others tap <strong>Join a game</strong> and pick it.</li>
-      <li>The host chooses Easy, Medium or Hard words and taps <strong>Start round</strong>. Everyone gets the same word, and the countdown starts on every device at once.</li>
-      <li>Draw! Apple Intelligence on your device looks at your sketch about once a second and says what it thinks it is.</li>
-      <li>The first player whose AI says the word wins the round. Harder words score more points.</li>
-    </ol>
-    <p>Want to warm up? <strong>Practice solo</strong> lets you play on your own.</p>
-  </div>
-
-  <div class="card">
-    <h2>Requirements</h2>
-    <ul>
-      <li>An iPhone or iPad that supports <strong>Apple Intelligence</strong>, running iOS 27 or later, with Apple Intelligence turned on.</li>
-      <li>For multiplayer, everyone needs to be nearby: on the same Wi-Fi network, or within Wi-Fi range for a direct connection. No accounts or internet connection are needed.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>Help</h2>
-    <h3>We can't find each other's games</h3>
-    <p>Scribblitz needs permission to use the local network. On each device, open <strong>Settings › Privacy &amp; Security › Local Network</strong> and make sure Scribblitz is turned on. Also check that everyone is on the same Wi-Fi network and has the latest version of the app.</p>
-    <h3>The home screen says Apple Intelligence isn't available</h3>
-    <p>Make sure your device supports Apple Intelligence and that it's turned on in <strong>Settings › Apple Intelligence &amp; Siri</strong>. Right after turning it on, Apple Intelligence may need a little while to download before Scribblitz can use it.</p>
-    <h3>The AI won't guess my drawing</h3>
-    <p>Try drawing bigger and bolder, and add the details that make the object recognisable: a handle on an umbrella, ears and whiskers on a cat. The AI only starts guessing once there's enough drawn to recognise.</p>
-  </div>
-
-  <div class="card contact">
-    <h2>Contact</h2>
-    <p>Questions, problems or ideas? Email <a href="mailto:scribblitz.sts@erine.eu">scribblitz.sts@erine.eu</a>.</p>
-  </div>
-
-  <footer>
-    <a href="privacy.html">Privacy policy</a> · <a href="https://www.stephensykes.com">stephensykes.com</a>
-  </footer>
+  <section class="help" id="help">
+    <h2>Help &amp; contact</h2>
+    <p>Each player needs an iPhone, iPad or Mac that supports Apple Intelligence, running iOS 27, iPadOS 27 or macOS 27 or later, with Apple Intelligence turned on.</p>
+    <details>
+      <summary>Can we play without an internet connection?</summary>
+      <p>Yes. Play solo, or join a nearby host over the same Wi-Fi network or a direct Wi-Fi connection. Only the host and players joining online need internet access for an online game.</p>
+    </details>
+    <details>
+      <summary>Why can’t I see a nearby game?</summary>
+      <p>Check that someone has selected <strong>Host a game</strong>. Turn on Wi-Fi, try the same network and make sure Scribblitz has Local Network permission under <strong>Privacy &amp; Security</strong> in Settings or System Settings.</p>
+    </details>
+    <details>
+      <summary>My invite link or code isn’t working</summary>
+      <p>Check that you and the host have version 1.3 or later and an internet connection. Leave any other game first. If the link doesn’t open the app, enter the code under <strong>Join a game</strong>. If the host left, ask for a new invite.</p>
+    </details>
+    <details>
+      <summary>Why is Apple Intelligence unavailable?</summary>
+      <p>Check <strong>Apple Intelligence &amp; Siri</strong> in Settings or System Settings. If you’ve just turned it on, give your device time to download the models before trying again.</p>
+    </details>
+    <details>
+      <summary>How can I get a better guess?</summary>
+      <p>Draw big and start with the detail that gives the word away. Try a hook on an umbrella, whiskers on a cat or a sail on a boat.</p>
+    </details>
+    <p>Still stuck? Email <a href="mailto:scribblitz.sts@erine.eu">scribblitz.sts@erine.eu</a>.</p>
+  </section>
+  <footer><a href="privacy.html">Privacy policy</a> · <a href="../">stephensykes.com</a></footer>
 </main>
 </body>
 </html>

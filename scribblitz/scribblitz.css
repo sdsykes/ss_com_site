@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "Loved by the King";
+  src: url("media/LovedbytheKing.ttf") format("truetype");
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: linear-gradient(#def3ff, #fff 560px);
+  color: #172f54;
+  font: 17px/1.55 system-ui, sans-serif;
+}
+main { max-width: 1100px; margin: auto; padding: 44px 5% 28px; box-sizing: content-box; }
+h1, h2 { font: 400 48px/1.1 "Loved by the King", cursive; margin: 0 0 12px; }
+h1 { font-size: clamp(72px, 8vw, 100px); }
+p { margin: 0 0 16px; }
+a { color: #1756af; font-weight: 650; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #1756af; outline-offset: 5px; }
+.hero, .play { display: grid; align-items: center; gap: clamp(28px, 5vw, 64px); }
+.hero { grid-template-columns: 4fr 5fr; margin-bottom: 48px; }
+.hero > *, .play > * { min-width: 0; }
+.edition { font-size: 14px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 24px; }
+.button { background: #245eb9; color: white; text-decoration: none; padding: 12px 20px; border-radius: 30px; }
+.button:hover { background: #174b9b; }
+img, video { display: block; width: 100%; height: auto; border-radius: 18px; }
+.play { grid-template-columns: 5fr 4fr; }
+.play ol { padding-left: 1.4em; }
+.play li { margin-bottom: 12px; }
+.play li::marker { color: #1756af; font-weight: 750; }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4%; align-items: start; }
+.shots img { border: 1px solid #d2e7fb; }
+.shots img + img { margin-top: 18%; }
+.help, .policy { max-width: 740px; margin-inline: auto; }
+.help { margin-top: 48px; }
+details { border-bottom: 1px solid #c1ddf5; }
+summary { cursor: pointer; color: #1756af; font-weight: 650; padding: 16px 0; }
+.help > p:last-child { margin-top: 24px; }
+.policy header { text-align: center; margin-bottom: 32px; }
+.policy header img { width: 96px; margin: 0 auto 16px; border-radius: 22px; }
+.policy h1 { font-size: clamp(48px, 7vw, 68px); }
+.policy h2 { margin-top: 32px; font-size: 38px; }
+footer { margin-top: 44px; border-top: 1px solid #c1ddf5; padding-top: 22px; text-align: center; font-size: 15px; }
+@media (max-width: 760px) {
+  main { padding-top: 28px; }
+  .hero, .play { grid-template-columns: 1fr; }
+  .hero { text-align: center; margin-bottom: 32px; }
+  .actions { justify-content: center; }
+  .shots { max-width: 440px; margin: auto; }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Scribblitz 1.3 – Media kit</title>
+<meta name="description" content="Watch a round of Scribblitz and download the game overview, artwork and screenshots for iPhone, iPad and Mac.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../scribblitz.css">
+<style>
+  .media > *, .gallery > * { min-width: 0; }
+  img, video { margin-bottom: 10px; }
+  header > a, .gallery a { text-align: center; font-size: 15px; }
+  .media { display: grid; grid-template-columns: 1fr 2.5fr; gap: clamp(28px, 5vw, 64px); }
+  .media p { font-size: 15px; }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .large { grid-template-columns: 1fr 1.51fr; margin-top: 28px; }
+  .gallery img { border: 1px solid #d2e7fb; border-radius: 12px; }
+  @media (max-width: 760px) {
+    .media { grid-template-columns: 1fr; text-align: center; }
+    video { max-width: 260px; margin-inline: auto; }
+    .gallery { gap: 10px; }
+    .gallery a { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <p class="edition">Media kit · Version 1.3</p>
+      <h1>Scribblitz</h1>
+      <p>Everyone draws the same word while Apple Intelligence guesses on each player’s device. The first correct guess wins.</p>
+      <p>New in 1.3: friends across the table and across the world can play in the same round on iPhone, iPad and Mac.</p>
+      <div class="actions">
+        <a class="button" href="Scribblitz-Media.zip" download>Download kit · ZIP, 8 MB</a>
+        <a href="Scribblitz-Overview.pdf">Overview (PDF)</a>
+      </div>
+    </div>
+    <a href="Scribblitz-Artwork.png">
+      <img src="Scribblitz-Artwork.png" width="3840" height="2160" alt="Scribblitzer waving between a mushroom and an umbrella">
+      Original artwork · PNG, 3840 × 2160
+    </a>
+  </header>
+  <div class="media">
+    <section>
+      <h2>Gameplay</h2>
+      <video controls playsinline preload="none" width="886" height="1920" poster="gameplay-poster.jpg" src="Scribblitz-Gameplay.mp4" aria-label="A round of Scribblitz on iPhone" aria-describedby="round"></video>
+      <p><a href="Scribblitz-Gameplay.mp4" download>Download video · MP4, 24 s</a></p>
+      <p id="round">Alex hosts a round and draws an umbrella. The guesses go from “hill” to “mushroom” until a hooked handle wins the round.</p>
+      <p>Silent iPhone demo with simulated players and guesses.</p>
+    </section>
+    <section>
+      <h2>Screenshots</h2>
+      <p>Open any screenshot for the full-resolution PNG.</p>
+      <div class="gallery">
+        <a href="Screenshots/01-iPhone-Lobby.png">
+          <img loading="lazy" src="Screenshots/01-iPhone-Lobby.png" width="1320" height="2868" alt="Four players in the lobby with the option to get an invite code">
+          iPhone · Lobby
+        </a>
+        <a href="Screenshots/02-iPhone-Drawing.png">
+          <img loading="lazy" src="Screenshots/02-iPhone-Drawing.png" width="1320" height="2868" alt="An unfinished umbrella that looks like a mushroom">
+          iPhone · Drawing
+        </a>
+        <a href="Screenshots/03-iPhone-Results.png">
+          <img loading="lazy" src="Screenshots/03-iPhone-Results.png" width="1320" height="2868" alt="The winning umbrella and the other players’ sketches">
+          iPhone · Results
+        </a>
+      </div>
+      <div class="gallery large">
+        <a href="Screenshots/04-iPad-Home.png">
+          <img loading="lazy" src="Screenshots/04-iPad-Home.png" width="2064" height="2752" alt="Scribblitzer on the home screen">
+          iPad · Home
+        </a>
+        <a href="Screenshots/05-Mac-Lighthouse.png">
+          <img loading="lazy" src="Screenshots/05-Mac-Lighthouse.png" width="2000" height="1764" alt="A lighthouse drawing with the guess “Is it a rocket?”">
+          Mac · Lighthouse
+        </a>
+      </div>
+    </section>
+  </div>
+  <footer>Contact Stephen Sykes · <a href="mailto:scribblitz.sts@erine.eu">scribblitz.sts@erine.eu</a></footer>
+</main>
+</body>
+</html>

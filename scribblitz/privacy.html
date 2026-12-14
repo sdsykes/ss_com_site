@@ -1,104 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scribblitz – Privacy Policy</title>
-<meta name="description" content="Privacy policy for Scribblitz, the drawing race game where AI guesses your sketches.">
+<title>Scribblitz – Privacy policy</title>
+<meta name="description" content="How Scribblitz handles your name, sketches and game information when you play solo, nearby or online on iPhone, iPad and Mac.">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Loved+by+the+King&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --navy: #1b3c61;
-    --blue: #3570c9;
-    --sky: #9dd7ec;
-    --sky-light: #ddf2fa;
-    --paper: #f6fafc;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--navy);
-    background: linear-gradient(180deg, var(--sky-light) 0%, var(--sky) 100%) fixed;
-  }
-  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 60px; }
-  header { text-align: center; margin-bottom: 28px; }
-  header img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 8px 20px rgba(27, 60, 97, 0.25); }
-  h1 { font-family: "Loved by the King", cursive; font-weight: 400; font-size: 64px; line-height: 1; margin: 18px 0 4px; }
-  .subtitle { margin: 0; font-size: 20px; font-weight: 600; }
-  .updated { margin: 6px 0 0; font-size: 14px; opacity: 0.7; }
-  .card {
-    background: var(--paper);
-    border: 2px solid var(--navy);
-    border-radius: 18px;
-    padding: 6px 26px 20px;
-    box-shadow: 0 4px 0 var(--navy);
-  }
-  h2 { font-size: 20px; margin: 26px 0 6px; }
-  p, ul { margin: 0 0 12px; }
-  ul { padding-left: 22px; }
-  li { margin-bottom: 4px; }
-  a { color: var(--blue); }
-  footer { text-align: center; font-size: 14px; margin-top: 28px; opacity: 0.75; }
-</style>
+<link rel="stylesheet" href="scribblitz.css">
 </head>
 <body>
-<main>
+<main class="policy">
   <header>
-    <img src="icon.png" alt="Scribblitz app icon">
-    <h1>Scribblitz</h1>
-    <p class="subtitle">Privacy Policy</p>
-    <p class="updated">Last updated: 24 November 2026</p>
+    <a href="./"><img src="icon.png" width="96" height="96" alt="Scribblitz support"></a>
+    <h1>Scribblitz privacy policy</h1>
+    <p>Version 1.3 · Last updated <time datetime="2026-12-14">14 December 2026</time></p>
   </header>
 
-  <div class="card">
-    <p style="margin-top:20px">Scribblitz is a drawing game for iPhone and iPad made by Stephen Sykes. This policy explains what happens to your information when you play.</p>
+  <p>Scribblitz is a drawing game for iPhone, iPad and Mac made by Stephen Sykes. There are no accounts, ads, analytics or tracking in the app.</p>
 
-    <h2>What we collect</h2>
-    <p><strong>Nothing.</strong> Scribblitz has no accounts, no ads and no analytics. We, the developer, don't collect or keep any information about you or your drawings.</p>
+  <h2>On your device</h2>
+  <p>Apple Intelligence guesses what you draw on your device, even in online games. Your sketch doesn’t need to go to a server for recognition. In <strong>Practice solo</strong>, your drawings and guesses stay on your device.</p>
+  <p>Scribblitz remembers your player name and Scribblitzer’s hat colour on your device. Your name initially comes from the device name. You can change it on the home screen before you play.</p>
 
-    <h2>What stays on your device</h2>
-    <ul>
-      <li><strong>Your player name</strong> is stored on your device so you don't have to type it again.</li>
-      <li><strong>The AI</strong> that guesses your drawings is Apple Intelligence, running on your own device. Your drawings aren't sent to us or to anyone else for this.</li>
-    </ul>
+  <h2>What other players see</h2>
+  <p>When you host a game, your player name appears in the list of nearby games. In a multiplayer game, players see one another’s names, live guesses, scores and drawings at the end of each round. The game also exchanges a randomly generated player ID and timing information to keep the round in sync and decide who won.</p>
 
-    <h2>What's shared with other players</h2>
-    <p>When you play a multiplayer game, your device shares only what the game needs with the other players in it:</p>
-    <ul>
-      <li>your player name,</li>
-      <li>what the AI guesses while you draw,</li>
-      <li>your drawing at the end of each round, so everyone's drawings can be shown on the results screen.</li>
-    </ul>
-    <p>This information goes only to the devices of the people in your game. It isn't stored after the game ends.</p>
+  <h2>Nearby games</h2>
+  <p>Scribblitz uses Local Network permission to find hosts and connect to nearby devices over Wi-Fi. Nearby players connect directly to the host. If everyone joins this way and the host doesn’t request an invite code, the game doesn’t use the internet relay.</p>
 
-    <h2>Playing nearby</h2>
-    <p>When you play with people nearby, your device connects directly to theirs over your local network (Wi-Fi). Nothing goes over the internet.</p>
+  <h2>Online and mixed games</h2>
+  <p>When the host requests a code, Scribblitz opens a room on a relay service running on Cloudflare. Anyone with the link or code can join while the room is open. Share it only with people you want to play with. The room closes when the host disconnects.</p>
+  <p>The host’s device runs the game. The relay forwards game messages between the host and online players. If nearby and online friends play together, the host also forwards nearby players’ game information, including their drawings, to the online players.</p>
+  <p>The relay keeps a numeric counter for each room to assign connections. It doesn’t save the contents of game messages, such as player names, sketches or guesses. Cloudflare processes network details such as IP addresses and the requested URL, which includes the game code when you open an invite link or join by code. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</p>
 
-    <h2>Playing over the internet</h2>
-    <p>When you host a game with an invite code, or join one with a code, the game information listed above passes through a relay server we run on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. The relay only passes messages between the players in your game. It doesn't read them, store them or keep any record of who played. A game's code stops working as soon as its host leaves.</p>
-    <p>Like any internet service, Cloudflare handles your device's IP address so it can deliver the messages. We don't keep it or use it for anything else.</p>
+  <h2>Playing with children</h2>
+  <p>The same privacy practices apply to all players. Help children choose a nickname, keep personal details out of drawings and share invitations only with people they know.</p>
 
-    <h2>Local network permission</h2>
-    <p>Scribblitz asks for permission to use the local network. This is only used to find nearby games and connect to the other players' devices. You don't need it to play over the internet with a code.</p>
-
-    <h2>Children</h2>
-    <p>Scribblitz doesn't collect any personal information from anyone, including children.</p>
-
-    <h2>Changes</h2>
-    <p>If this policy changes, the new version will be posted on this page.</p>
-
-    <h2>Contact</h2>
-    <p>Questions? Email <a href="mailto:scribblitz.sts@erine.eu">scribblitz.sts@erine.eu</a>.</p>
-  </div>
-
-  <footer><a href="./">Scribblitz support</a> · <a href="https://www.stephensykes.com">stephensykes.com</a></footer>
+  <h2>Changes and contact</h2>
+  <p>Updates to this policy will appear here. For privacy questions, email <a href="mailto:scribblitz.sts@erine.eu">scribblitz.sts@erine.eu</a>.</p>
+  <footer><a href="./">Scribblitz support</a> · <a href="../">stephensykes.com</a></footer>
 </main>
 </body>
 </html>
